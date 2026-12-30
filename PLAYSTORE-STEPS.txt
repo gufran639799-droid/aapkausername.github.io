@@ -1,0 +1,24 @@
+PLAY STORE LAUNCH (Hinglish)
+Ye web app package hai. APK/AAB step 3 me banega.
+
+1. privacy.html me YOUR-EMAIL-HERE ki jagah apni email likhein.
+2. app.netlify.com/drop par poora folder upload karein, free account se site claim karein. https link milega.
+   Phone par kholkar test karein. Phir net band karke dobara kholein.
+   Purana data naye link par apne aap nahi aayega (data har link ka alag hota hai). Pehle backup le lein.
+3. pwabuilder.com par link daalein > Package for stores > Android.
+   Package ID jaise com.indianupvcglass.app, version 1. Target API 36 check karein.
+   ZIP me .aab, assetlinks.json aur signing key milegi. KEY aur password sambhal kar rakhein.
+4. assetlinks.json ko folder me .well-known/assetlinks.json par rakh kar Netlify par dobara upload karein.
+5. play.google.com/console par developer account banayein (ek baar $25), ID verify karein.
+6. Create app. Store listing: naam, description, 512x512 icon, 1024x500 feature graphic, kam se kam 2 phone screenshots.
+7. App content bharein: privacy policy link (aapka-link/privacy.html), Data safety, content rating, target audience.
+8. Closed testing banayein, .aab upload karein. Play App Signing ka SHA-256 bhi assetlinks.json me jodein.
+9. Naya personal account: kam se kam 12 tester lagatar 14 din opted-in rahein (15-20 rakhein).
+10. Apply for production, sawalon ke jawab dein, approval ke baad publish.
+
+NOTE
+- Poora folder structure waisa hi upload karein (icons/ aur .well-known/ ke saath).
+- .well-known/assetlinks.json me PWABuilder wala package name aur SHA-256 bharein.
+- Offline test: link ek baar net ke saath kholein, 10 second rukein, net band karke dobara kholein.
+- Naya update upload karne ke baad app ko do baar kholein.
+- Screenshots apne phone se app ke lein.
